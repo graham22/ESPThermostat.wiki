@@ -3,7 +3,7 @@ Welcome to the ESPThermostat wiki!
 # Wifi setup:
 
 The ESPThermostat will boot up in AP mode with "ESPThermostat" as the access point SSID name.
-The default AP password is ESPThermostat.
+The default AP password is ESPThermostat. If the AP is not connected within 30 seconds, it will attempt to connect to the configured wifi ssid.
 
 ![](https://github.com/graham22/ESPThermostat/blob/master/Pictures/AP.PNG)
 
