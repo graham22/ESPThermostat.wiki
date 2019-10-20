@@ -7,3 +7,23 @@ The default AP password is ESPThermostat.
 
 ![](https://github.com/graham22/ESPThermostat/blob/master/Pictures/AP.PNG)
 
+# MQTT support
+
+<h2>MQTT status</h2>
+<ul>
+<li>/<root_topic>/stat/TEMPERATURE {"CURRENT_TEMPERATURE":"21.1"}</li>
+<li>/<root_topic>/stat/TEMPERATURE {"SET_TEMPERATURE":"22.5"}</li>
+<li>/<root_topic>/stat/ACTION (heating idle off)</li>
+<li>/<root_topic>/stat/MODE (heat off)</li>
+</ul>
+<h2>MQTT commands</h2>
+<ul>
+<li>/<root_topic>/cmnd/TEMPERATURE UP</li>
+<li>/<root_topic>/cmnd/TEMPERATURE DOWN</li>
+<li>/<root_topic>/cmnd/TEMPERATURE 21.5</li>
+<li>/<root_topic>/cmnd/MODE heat</li>
+<li>/<root_topic>/cmnd/MODE off</li>
+</ul>
+  
+</p>
+
