@@ -11,23 +11,27 @@ The default AP password is ESPThermostat. If the AP is not connected within 30 s
 
 <h2>MQTT status</h2>
 <ul>
-<li>/*root topic*/stat/TEMPERATURE {"CURRENT_TEMPERATURE":"21.1"}</li>
-<li>/*root topic*/stat/TEMPERATURE {"SET_TEMPERATURE":"22.5"}</li>
-<li>/*root topic*/stat/ACTION (heating idle off)</li>
-<li>/*root topic*/stat/MODE (heat off)</li>
+<li>*root topic*/stat/TEMPERATURE {"CURRENT_TEMPERATURE":"21.1"}</li>
+<li>*root topic*/stat/TEMPERATURE {"SET_TEMPERATURE":"22.5"}</li>
+<li>*root topic*/stat/ACTION (heating idle off)</li>
+<li>*root topic*/stat/MODE (heat off)</li>
 </ul>
 <h2>MQTT commands</h2>
 <ul>
-<li>/*root topic*/cmnd/TEMPERATURE UP</li>
-<li>/*root topic*/cmnd/TEMPERATURE DOWN</li>
-<li>/*root topic*/cmnd/TEMPERATURE 21.5</li>
-<li>/*root topic*/cmnd/MODE heat</li>
-<li>/*root topic*/cmnd/MODE off</li>
+<li>*root topic*/cmnd/TEMPERATURE UP</li>
+<li>*root topic*/cmnd/TEMPERATURE DOWN</li>
+<li>*root topic*/cmnd/TEMPERATURE 21.5</li>
+<li>*root topic*/cmnd/MODE heat</li>
+<li>*root topic*/cmnd/MODE off</li>
 </ul>
   
+where *root topic* is "Thing Name"/"device ID"/climate
+
 </p>
 
 ## Home Assistant configuration 
+
+if you have "Auto Discovery" turned on, the following configuration is added for you.
 
 ![](https://github.com/graham22/ESPThermostat/blob/master/Pictures/HomeAssistant.PNG)
 
