@@ -15,6 +15,7 @@ The default AP password is ESPThermostat. If the AP is not connected within 30 s
 <li>*root topic*/stat/TEMPERATURE {"SET_TEMPERATURE":"22.5"}</li>
 <li>*root topic*/stat/ACTION (heating idle off)</li>
 <li>*root topic*/stat/MODE (heat off)</li>
+<li>*root topic*/tele/LWT(Online Offline)</li>
 </ul>
 <h2>MQTT commands</h2>
 <ul>
