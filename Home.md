@@ -31,7 +31,9 @@ where *root topic* is "Thing Name"/"device ID"/climate
 
 ## Home Assistant configuration 
 
-if you have "Auto Discovery" turned on, the following configuration is added for you.
+if you have "Auto Discovery" turned on in home assistant (discovery:), the configuration is automatically added.
+
+Example manual configuration in /config/configuration.yaml
 
 ![](https://github.com/graham22/ESPThermostat/blob/master/Pictures/HomeAssistant.PNG)
 
